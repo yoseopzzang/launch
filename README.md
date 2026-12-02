@@ -7,7 +7,7 @@
 Requires a local Codex CLI, Herdr Core (`hc`), Python 3.9+, and the Codex skills `herdr`, `codex-monitor`, `caveman`, `andrej-karpathy-skill`, and `ponytail`. The project must already have a training entry point and a configured execution backend.
 
 ```sh
-git clone https://github.com/YoSeop-BHI/launch.git
+git clone https://github.com/yoseopzzang/launch.git
 cd launch
 python3 install.py --network
 hc templates
